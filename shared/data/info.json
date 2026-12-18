@@ -1,0 +1,306 @@
+{
+  "longitude": -90.24722659999999,
+  "input_id": "6efb621c-7352-4a72-83e7-26d0f62f023e",
+  "link": "https://www.google.com/maps/place/Clem%27s+Plumbing+Services,+LLC/data=!4m7!3m6!1s0x8620ba6801fa7069:0x38930b4f8491847d!8m2!3d29.9850686!4d-90.2472266!16s%2Fg%2F1262z1fm6!19sChIJaXD6AWi6IIYRfYSRhE8Lkzg?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "4076614523854881917",
+  "title": "Clem's Plumbing Services, LLC",
+  "categories": [
+    "Plumber"
+  ],
+  "category": "Plumber",
+  "address": "1219 Oxley St, Kenner, LA 70062",
+  "open_hours": {
+    "Friday": [
+      "8:30 AM–5 PM"
+    ],
+    "Monday": [
+      "8:30 AM–5 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "8:30 AM–5 PM"
+    ],
+    "Tuesday": [
+      "8:30 AM–5 PM"
+    ],
+    "Wednesday": [
+      "8:30 AM–5 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(504) 738-3587",
+  "plus_code": "XQP3+24 Kenner, Louisiana",
+  "review_count": 24,
+  "review_rating": 4,
+  "reviews_per_rating": {
+    "1": 5,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 17
+  },
+  "latitude": 29.985068599999998,
+  "longtitude": -90.24722659999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4ksz_BQ5Vi6sfbT55M1erg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=287.03397&pitch=0&thumbfov=100",
+  "timezone": "America/Chicago",
+  "price_range": "",
+  "data_id": "0x8620ba6801fa7069:0x38930b4f8491847d",
+  "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=4ksz_BQ5Vi6sfbT55M1erg",
+  "place_id": "ChIJaXD6AWi6IIYRfYSRhE8Lkzg",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4ksz_BQ5Vi6sfbT55M1erg&cb_client=maps_sv.tactile.gps&w=224&h=298&yaw=287.03903&pitch=0&thumbfov=100"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Szpq1yFCGmLltnkwkbnw8TtLZsggyHHfIvCGJDfq2bLBkNHLEuvzAse0XluWNDm-UFhptrfriqq2I4aYuANrcsQCVWsrU_f6PDvmxpSG-ouNc6EMVwBq9aFDJ9rTzib-Xq6HVyyQ=w440-h298-k-no"
+    },
+    {
+      "title": "Street View & 360°",
+      "image": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4ksz_BQ5Vi6sfbT55M1erg&cb_client=maps_sv.tactile.gps&w=224&h=298&yaw=287.03903&pitch=0&thumbfov=100"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "106147127819574945083",
+    "name": "Clem's Plumbing Services, LLC (Owner)",
+    "link": "https://www.google.com/maps/contrib/106147127819574945083"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "1219 Oxley St",
+    "city": "Kenner",
+    "postal_code": "70062",
+    "state": "Louisiana",
+    "country": "US"
+  },
+  "credit_cards_accepted": [
+    "MasterCard"
+  ],
+  "about": [
+    {
+      "id": "offerings",
+      "name": "Offerings",
+      "options": [
+        {
+          "name": "Repair services",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "name": "Payments",
+      "options": [
+        {
+          "name": "Credit cards",
+          "enabled": true,
+          "values": [
+            "MasterCard"
+          ]
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Denise Rocco",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVE96ERfSCfxisRf04rKCt352iyGWcq5g92A2nVIM6Zpr697tm1=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Clem’s rescued us more than once on short notice when tenants caused plumbing issues.  The office staff are always pleasant when answering calls, the prices are reasonable, and I have no complaints about the work they’ve completed for us in two homes.",
+      "Images": null,
+      "When": "6 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25OR05EVm9WMmRQUlZwTFZsbFNhMnByWjJ4UFdVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101104009683443982559/reviews?hl=en-US",
+      "posted_at_unix_micros": 1779547588801374,
+      "updated_at_unix_micros": 1779547769954555,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Clem’s rescued us more than once on short notice when tenants caused plumbing issues.  The office staff are always pleasant when answering calls, the prices are reasonable, and I have no complaints about the work they’ve completed for us in two homes.",
+      "text_translated": "",
+      "published_at": "2026-05-23T14:46:28.801374Z"
+    },
+    {
+      "Name": "wade Keller",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJZnEM9T7UHvXX76gI5wUkelnW3nGh6foM9DutiAr09HVH3PA=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "Proceed with caution! Doesn't do the work that he states he's going to do in the Estimate that he gives you.\nI needed the sewer line running from my house to the city line replaced. The estimate I received from him stated the following:\n1.Replace Sewer Line in front yard.\n2.Break and replace CONCRETE 50ft give or take.\nIt was noted that the sewer line is under concrete all the way to the 6\" city line. The total estimate was $7000.00\nThey come out and do the work. Instead of running the sewer line where the original one was which was underneath the sidewalk that runs from my front porch to my driveway that they have clearly marked with spray paint(hence the 50ft of concrete give or take), they decided to run it out into my yard. They only broke up approximately 15ft of my driveway to be able to access the original sewer line connection to the city's line. After the job was complete, I got the FIRST invoice(notice I said first). That invoice stated the following:\n1. Replace sewer line in front yard\n2. Break and replace approximately 50ft of concrete.\nThe bill was still for the whole $7000.00. When I called the office and asked why I was still getting charged for breaking and replacing 50ft of concrete when they only broke up approximately 15ft, their response(after being put on hold)was, \"The invoice was mis-worded. It was SUPPOSE TO say replace 50ft of sewer line and break and replace CONCRETE as needed.\" Convenient don't ya think? I told them just come get the check. After giving him the check for the whole $7000.00, he hands me a SECOND new invoice stating the story they made up when I called. Surprise, surprise. Totally unprofessional. And don't even get me started on the workmanship. They didn't even try to level out the dirt that was dug out for the trench. And as far as the concrete work, my driveway was sinking before they did their work and it looked better then, then it does now! Wish I would have read the reviews before letting him do the work.",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfa7kzi4493dVmY65mMtrK0O_ntMKPdcALz6OPb7aIhbrLoER0x0J2yVrs2_GdE4f7BdwaeDBU1lHxQZY0_1gQfP-CJmoPKREdbxGsmAwDwfKaL0HRWWZKg3-OgCksnXIstVos=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLcOANsKetkzvuUgdkb75ANvWrtFC2DOccbdQ1IJAHR__1aUbIbvyKRQEctducilS0YvYnUw8tZ88_04Bwz9VZlIp18bCIFN8vGKCwxQ1OaVEpnK3qaD8_ClIR-6bwVi7U-8sNuDFg=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLfuH0ZTIYh8DUJbwJELa-FTv5GbENj0VDIDJ61yyKRdnXrNMnEzlZ7w8BArNBHbY6vDkRvzlANwPaDpM_neVLobiDsvpJp15bEkPQaeOoSNoTgfAxWh6s2uNzVKj4ev6Z0yQoit=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdU8XLM1YWFE8FlHlx3MISI3ENPK9XCr2iDov3GbdSxd9APypsWF7ih4PBTJhQBAe0_GPFqPtui6-s-C0oJp8ySe-BrY7xoBgmUgiqzWTuc6GeAAhOmLlSKQB4IVDwjgnUUJKFS=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AABkmLdcvIsiYheNdYwkMhcwT7CV-zqR1gRtbCryWmMa6pQYOm_5TirZt_PD_twNncISIjUGnoxecTVR4j-0H3wYoZfsbAgL4kUI-9C4jRYQbPvtKmRES93O6X4iyuxfQ03QGWX6itY=k-no"
+      ],
+      "When": "a year ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnTURJazVhSmpRRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/101864918734241006014/reviews?hl=en-US",
+      "posted_at_unix_micros": 1744485482432097,
+      "updated_at_unix_micros": 1744485482432097,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Proceed with caution! Doesn't do the work that he states he's going to do in the Estimate that he gives you.\nI needed the sewer line running from my house to the city line replaced. The estimate I received from him stated the following:\n1.Replace Sewer Line in front yard.\n2.Break and replace CONCRETE 50ft give or take.\nIt was noted that the sewer line is under concrete all the way to the 6\" city line. The total estimate was $7000.00\nThey come out and do the work. Instead of running the sewer line where the original one was which was underneath the sidewalk that runs from my front porch to my driveway that they have clearly marked with spray paint(hence the 50ft of concrete give or take), they decided to run it out into my yard. They only broke up approximately 15ft of my driveway to be able to access the original sewer line connection to the city's line. After the job was complete, I got the FIRST invoice(notice I said first). That invoice stated the following:\n1. Replace sewer line in front yard\n2. Break and replace approximately 50ft of concrete.\nThe bill was still for the whole $7000.00. When I called the office and asked why I was still getting charged for breaking and replacing 50ft of concrete when they only broke up approximately 15ft, their response(after being put on hold)was, \"The invoice was mis-worded. It was SUPPOSE TO say replace 50ft of sewer line and break and replace CONCRETE as needed.\" Convenient don't ya think? I told them just come get the check. After giving him the check for the whole $7000.00, he hands me a SECOND new invoice stating the story they made up when I called. Surprise, surprise. Totally unprofessional. And don't even get me started on the workmanship. They didn't even try to level out the dirt that was dug out for the trench. And as far as the concrete work, my driveway was sinking before they did their work and it looked better then, then it does now! Wish I would have read the reviews before letting him do the work.",
+      "text_translated": "",
+      "reply_text_original": "Please post picks of the invoice with the yard \nLooked great when I left \nAlso please post pics of the $2000k discount you received \nAlso please let everyone know that we tunneled 5’ under the house which was another $1000.00 charge that we did not charge you for!!!\nSo contractors beware no good deed goes unpunished \nObviously!!!",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1744586438000000,
+      "reply_updated_at_unix_micros": 1746848153000000,
+      "published_at": "2025-04-12T19:18:02.432097Z"
+    },
+    {
+      "Name": "Ashley Stockton",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXZcfeo64S_AzsLerz1negWNLj9SEAC_dcyJFYyEGzffvxXUz3Z=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Absolutely phenomenal service!!! From start to finish, everything was perfect. They scheduled me quickly, explained everything in detail so I knew exactly what to expect, showed up right on time, and worked cleanly and efficiently. The level of professionalism and care was outstanding. I couldn’t be happier and will definitely be recommending them to everyone I know!",
+      "Images": null,
+      "When": "10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT201cU0zaDNUMUJ3T0hsUWFsSjNiVXRJZWxKcGNWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105306780597212047601/reviews?hl=en-US",
+      "posted_at_unix_micros": 1768520772463823,
+      "updated_at_unix_micros": 1768520772463823,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Absolutely phenomenal service!!! From start to finish, everything was perfect. They scheduled me quickly, explained everything in detail so I knew exactly what to expect, showed up right on time, and worked cleanly and efficiently. The level of professionalism and care was outstanding. I couldn’t be happier and will definitely be recommending them to everyone I know!",
+      "text_translated": "",
+      "published_at": "2026-01-15T23:46:12.463823Z"
+    },
+    {
+      "Name": "Steven Berger",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLim6mBFWZy_DVfzY6PZHnQ281Jr1cDdwKqSIGrPrSzB8edBw=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "I had a terrible experience with Clems Plumbing. I called them to clear a blocked line at my rental property and they assured me everything was fixed and they charged me $300. However, almost two months later, I discovered they hadn't actually completed the job properly and left my sewer line open, causing raw sewage to flow out of my house. They cut a drain line and just left pieces behind my house without reconnecting anything.\n\nWhen I contacted them about the issue, they tried to blame me saying that we were told we needed additional work. This was a complete lie because why would I leave my sewer line open for two months if I had been informed of the problem? Their customer service was awful and they showed no remorse for the inconvenience and potential health hazard they caused.\n\nThey eventually came back out to repair the issue, but left without any communication or explanation. I have no idea if my plumbing is actually fixed and I am left feeling completely unsatisfied with their service. I would never recommend Clems Plumbing to anyone based on my experience. Avoid them at all costs.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURkbnY3RWZ3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/116166449778587498099/reviews?hl=en-US",
+      "posted_at_unix_micros": 1708733770200075,
+      "updated_at_unix_micros": 1708733770200075,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had a terrible experience with Clems Plumbing. I called them to clear a blocked line at my rental property and they assured me everything was fixed and they charged me $300. However, almost two months later, I discovered they hadn't actually completed the job properly and left my sewer line open, causing raw sewage to flow out of my house. They cut a drain line and just left pieces behind my house without reconnecting anything.\n\nWhen I contacted them about the issue, they tried to blame me saying that we were told we needed additional work. This was a complete lie because why would I leave my sewer line open for two months if I had been informed of the problem? Their customer service was awful and they showed no remorse for the inconvenience and potential health hazard they caused.\n\nThey eventually came back out to repair the issue, but left without any communication or explanation. I have no idea if my plumbing is actually fixed and I am left feeling completely unsatisfied with their service. I would never recommend Clems Plumbing to anyone based on my experience. Avoid them at all costs.",
+      "text_translated": "",
+      "reply_text_original": "We did fix the issue that was not our fault at no expense to the customer",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1744745861000000,
+      "reply_updated_at_unix_micros": 1744745861000000,
+      "published_at": "2024-02-24T00:16:10.200075Z"
+    },
+    {
+      "Name": "kelli stiebing",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIVDIoTWwis2aUNA5Ew_J7W3m0j0eyrkJYCxMoiPV00Wre9eg=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Can not recommend enough! Was in a bind and Clem came and helped me out instantly. Customer service was a 10/10 everyone I talked to was very kind & knowledgeable. Will recommend to everyone I know.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChdDSUhNMG9nS0VOV2xsY3J2OE4zTDN3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101182449576165660525/reviews?hl=en-US",
+      "posted_at_unix_micros": 1746844660676979,
+      "updated_at_unix_micros": 1746844660676979,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Can not recommend enough! Was in a bind and Clem came and helped me out instantly. Customer service was a 10/10 everyone I talked to was very kind & knowledgeable. Will recommend to everyone I know.",
+      "text_translated": "",
+      "reply_text_original": "Thank you! ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1746848050000000,
+      "reply_updated_at_unix_micros": 1746848050000000,
+      "published_at": "2025-05-10T02:37:40.676979Z"
+    },
+    {
+      "Name": "Mollie Gundersen",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVbUri4lJnLh1z_aQ5413wREqAc6TUp6etX7zUFrB8ewJzG2xw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I have been using Clem's Plumbing for my house and rental in Kona for 3 years now -- water heater replacement, facet replacements, plumbing repairs and maintenance, and plumbing mysteries.  Every time I reach out to Craig, he is always prompt to answer and responds with a sense of urgency every time.  I always recommend Craig and his team to my neighbors and friends.  5 Star Professionals!",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURqbTR2Q1pREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106605478465546450994/reviews?hl=en-US",
+      "posted_at_unix_micros": 1715113621048291,
+      "updated_at_unix_micros": 1715113636461414,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I have been using Clem's Plumbing for my house and rental in Kona for 3 years now -- water heater replacement, facet replacements, plumbing repairs and maintenance, and plumbing mysteries.  Every time I reach out to Craig, he is always prompt to answer and responds with a sense of urgency every time.  I always recommend Craig and his team to my neighbors and friends.  5 Star Professionals!",
+      "text_translated": "",
+      "reply_text_original": "Thanks ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1744586470000000,
+      "reply_updated_at_unix_micros": 1744586470000000,
+      "published_at": "2024-05-07T20:27:01.048291Z"
+    },
+    {
+      "Name": "Nikki Youngblood",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJGTSVHjn1Q-QFr89eqftdSRhSdByOC8lKOBST2gJoI3ypzIg=s120-c-rp-mo-br100",
+      "Rating": 4,
+      "Description": "I would really like to give them a 4.5 star! Always fast and friendly with really decent prices! Sometimes the work is a little not the best but still working. Like your faucet runs but there's barely any water pressure. And yes I've checked the water valve knobs",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNzX1lmLUNBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/118159632822450128894/reviews?hl=en-US",
+      "posted_at_unix_micros": 1581466928899029,
+      "updated_at_unix_micros": 1581466928899029,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I would really like to give them a 4.5 star! Always fast and friendly with really decent prices! Sometimes the work is a little not the best but still working. Like your faucet runs but there's barely any water pressure. And yes I've checked the water valve knobs",
+      "text_translated": "",
+      "published_at": "2020-02-12T00:22:08.899029Z"
+    },
+    {
+      "Name": "Susan Kemna",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIedIzeZMIsccmuGcjio9DCjdp90clEN9UkKaJYKG_I7A3mig=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "The attitude of the employee Chuck was ugly. All he wanted to do was tell me high ball prices to do work. He may know plumbing but customer service skills not in tact. I hope this improves. I helped pay his salary this week.",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNrc3Q3Y2J3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/115398866249630055413/reviews?hl=en-US",
+      "posted_at_unix_micros": 1561130482729369,
+      "updated_at_unix_micros": 1561130482729369,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "The attitude of the employee Chuck was ugly. All he wanted to do was tell me high ball prices to do work. He may know plumbing but customer service skills not in tact. I hope this improves. I helped pay his salary this week.",
+      "text_translated": "",
+      "published_at": "2019-06-21T15:21:22.729369Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
